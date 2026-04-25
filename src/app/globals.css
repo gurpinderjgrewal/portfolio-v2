@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f0705; /* Deep dark warm brown/black */
+  --foreground: #fdecd2; /* Warm parchment off-white */
+  --muted: rgba(253, 236, 210, 0.72);
+  --card: rgba(20, 10, 5, 0.4);
+  --card-border: rgba(212, 175, 55, 0.15); /* Gold border */
+  --accent: #b91c1c; /* Crimson red */
+  --accent-2: #d97706; /* Golden amber */
+  --ring: rgba(212, 175, 55, 0.45);
+}
+
+body {
+  font-family: var(--font-geist-sans);
+  background:
+    radial-gradient(1200px 700px at 18% -10%, rgba(185, 28, 28, 0.25), transparent 60%),
+    radial-gradient(1000px 700px at 88% 12%, rgba(217, 119, 6, 0.15), transparent 55%),
+    radial-gradient(900px 650px at 50% 110%, rgba(185, 28, 28, 0.15), transparent 60%),
+    var(--background);
+  color: var(--foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: rgba(185, 28, 28, 0.4);
+}
+
+.ember-ring {
+  box-shadow:
+    0 0 0 1px var(--card-border) inset,
+    0 0 0 4px rgba(217, 119, 6, 0.15),
+    0 0 32px rgba(185, 28, 28, 0.3);
+}
